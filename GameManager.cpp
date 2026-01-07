@@ -1,3 +1,5 @@
+#include "GameManager.h"
+//#include "GameManager.h"
 //#include "GameManager.h"
 //#include "IScene.h"
 //#include "TitleScene.h"
@@ -61,3 +63,16 @@
 //
 //    return 0;
 //}
+
+GameManager::GameManager()
+{
+}
+
+GameManager::~GameManager()
+{
+}
+
+int GameManager::Run()
+{
+	return 0;
+}

@@ -1,5 +1,5 @@
 #include <Novice.h>
-#include "GameManager.h"
+//#include "GameManager.h"
 
 const char kWindowTitle[] = "LE2D_08_オオノ_ユウキ";
 
@@ -14,14 +14,14 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	Novice::Initialize(kWindowTitle, 1280, 720);
 
 	// ゲームマネージャ生成
-	GameManager* gameManager = new GameManager();
+	/*GameManager* gameManager = new GameManager();*/
 
 	// ゲーム実行
-	gameManager->Run();
+	/*gameManager->Run();*/
 
 	
 	// 解放
-	delete gameManager;
+	/*delete gameManager;*/
 
 	// ライブラリの終了
 	Novice::Finalize();
