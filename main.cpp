@@ -19,6 +19,7 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	// ゲーム実行
 	gameManager->Run();
 
+	
 	// 解放
 	delete gameManager;
 

@@ -4,15 +4,15 @@
 
 using namespace KamataEngine;
 
-//ƒvƒŒƒCƒ„[
+//ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼
 class Player {
 
 private:
 
-	// ˆÊ’u
+	// ä½ç½®
 	Vector2 position_;
 
-	// ‘¬‚³
+	// é€Ÿã•
 	float speed_ = 2.0f;
 
 public:
@@ -23,9 +23,9 @@ public:
 
 	void Draw();
 
-	/// ‰EˆÚ“®
+	/// å³ç§»å‹•
 	void MoveRight();
 
-	/// ¶ˆÚ“®
+	/// å·¦ç§»å‹•
 	void MoveLeft();
 };
